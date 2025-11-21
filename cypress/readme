@@ -1,0 +1,10 @@
+# Para executar o cypress abrindo o modo web:
+npx cypress open
+
+# Sem abrir o modo web e gera um vídeo:
+# O comando npm test executa o npx cypress run porque está configurado dentro do arquivo package.json
+npx cypress run
+npx cypress run --config viewportHeight=1000, viewportWidth=600
+
+# ou, se você tiver um script no package.json:
+npm run cypress:open
